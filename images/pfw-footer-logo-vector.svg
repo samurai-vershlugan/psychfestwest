@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-12 -12 1560 1048" width="1560" height="1048" role="img" aria-labelledby="title">
+<title id="title">Psych Fest West — Alien Letters</title>
+<defs>
+  <linearGradient id="hero" gradientUnits="userSpaceOnUse" x1="0" y1="35" x2="1440" y2="450"><stop stop-color="#c052ce"/><stop offset=".29" stop-color="#ab81e2"/><stop offset=".57" stop-color="#70a9df"/><stop offset=".82" stop-color="#20c4c8"/><stop offset="1" stop-color="#00cbb9"/></linearGradient>
+  <linearGradient id="label" x2="100%" y2="100%"><stop stop-color="#9ee7fa"/><stop offset="1" stop-color="#2388a4"/></linearGradient>
+  <path id="p" fill-rule="evenodd" d="M13 51A39 39 0 0 1 52 12H263A39 39 0 0 1 302 51V180A40 40 0 0 1 262 220H75A21 21 0 0 0 54 241V993A20.5 20.5 0 0 1 13 993ZM74 54a20 20 0 0 0 0 40h164a20 20 0 0 0 0-40Zm0 82a20 20 0 0 0 0 40h164a20 20 0 0 0 0-40Z"/>
+  <path id="s-top" fill-rule="evenodd" d="M355 12H586a21 21 0 0 1 0 42H380a20 20 0 0 0 0 40h187a40 40 0 0 1 40 40v130a40 40 0 0 1-40 40H339a22 22 0 0 1 0-44h205a20 20 0 0 0 0-40H355a40 40 0 0 1-40-40V52a40 40 0 0 1 40-40Zm25 124a20 20 0 0 0 0 40h164a20 20 0 0 0 0-40Z"/>
+  <path id="y" fill-rule="evenodd" d="M623 33a21 21 0 0 1 42 0v40a21 21 0 0 0 21 21h164a21 21 0 0 0 21-21V33a21 21 0 0 1 42 0v147a40 40 0 0 1-40 40h-65a21 21 0 0 0-21 21v42a20 20 0 0 1-40 0v-42a21 21 0 0 0-21-21h-63a40 40 0 0 1-40-40Zm62 103a20 20 0 0 0 0 40h166a20 20 0 0 0 0-40Z"/>
+  <path id="c" d="M967 12h212a40 40 0 0 1 40 40v21a22 22 0 0 1-44 0 19 19 0 0 0-19-19H991a20 20 0 0 0-20 20v165a20 20 0 0 0 20 20h164a20 20 0 0 0 20-20 22 22 0 0 1 44 0v25a40 40 0 0 1-40 40H967a40 40 0 0 1-40-40V52a40 40 0 0 1 40-40Z"/>
+  <path id="h" fill-rule="evenodd" d="M1234 33a21 21 0 0 1 42 0v40a21 21 0 0 0 21 21h165a21 21 0 0 0 21-21V33a20.5 20.5 0 0 1 41 0v960a20.5 20.5 0 0 1-41 0V241a21 21 0 0 0-21-21h-165a21 21 0 0 0-21 21v42a21 21 0 0 1-42 0Zm62 103a20 20 0 0 0 0 40h167a20 20 0 0 0 0-40Z"/>
+  <path id="f" d="M119 388a45 45 0 0 1 45-45h244a23.5 23.5 0 0 1 0 47H186a21 21 0 0 0 0 42h221a23.5 23.5 0 0 1 0 47H186a21 21 0 0 0 0 42h221a23.5 23.5 0 0 1 0 47H186a21 21 0 0 0-21 21v45a23 23 0 0 1-46 0Z"/>
+  <path id="e" d="M446 389a46 46 0 0 1 46-46h243a23.5 23.5 0 0 1 0 47H513a21 21 0 0 0 0 42h222a23.5 23.5 0 0 1 0 47H513a21 21 0 0 0 0 42h222a23.5 23.5 0 0 1 0 47H513a21 21 0 0 0 0 42h222a23.5 23.5 0 0 1 0 47H492a46 46 0 0 1-46-46Z"/>
+  <path id="s" fill-rule="evenodd" d="M820 343h242a23.5 23.5 0 0 1 0 47H841a21 21 0 0 0 0 42h199a45 45 0 0 1 45 45v135a45 45 0 0 1-45 45H799a23.5 23.5 0 0 1 0-47h220a21 21 0 0 0 0-42H820a45 45 0 0 1-45-45V388a45 45 0 0 1 45-45Zm21 136a21 21 0 0 0 0 42h178a21 21 0 0 0 0-42Z"/>
+  <path id="t" d="M1126 343h264a23.5 23.5 0 0 1 0 47h-90a21 21 0 0 0 0 42h90a23.5 23.5 0 0 1 0 47h-90a21 21 0 0 0-21 21v134a22.5 22.5 0 0 1-45 0V500a21 21 0 0 0-21-21h-87a23.5 23.5 0 0 1 0-47h87a21 21 0 0 0 0-42h-87a23.5 23.5 0 0 1 0-47Z"/>
+  <path id="w" d="M119 713a23 23 0 0 1 46 0v230a21 21 0 0 0 42 0V795a23 23 0 0 1 46 0v148a21 21 0 0 0 42 0V795a23 23 0 0 1 46 0v148a21 21 0 0 0 42 0V713a23.5 23.5 0 0 1 47 0v254a45 45 0 0 1-45 45H164a45 45 0 0 1-45-45Z"/>
+  <g id="letter-shapes">
+    <use xlink:href="#p"/><use xlink:href="#s-top"/><use xlink:href="#y"/><use xlink:href="#c"/><use xlink:href="#h"/>
+    <use xlink:href="#f"/><use xlink:href="#e"/><use xlink:href="#s"/><use xlink:href="#t"/>
+    <use xlink:href="#w"/><g transform="translate(0 355)"><use xlink:href="#e"/><use xlink:href="#s"/><use xlink:href="#t"/></g>
+  </g>
+</defs>
+<use xlink:href="#letter-shapes" fill="none" stroke="url(#hero)" stroke-width="24" stroke-linejoin="round"/>
+<use xlink:href="#letter-shapes" fill="#07070b"/>
+<g id="vinyl-record">
+  <circle cx="1082" cy="157" r="81" fill="url(#hero)"/>
+  <circle cx="1082" cy="157" r="69" fill="#07070b"/>
+  <g fill="none" stroke="#63838e" stroke-opacity=".58" stroke-width="1.1">
+    <circle cx="1082" cy="157" r="58"/><circle cx="1082" cy="157" r="50"/><circle cx="1082" cy="157" r="42"/><circle cx="1082" cy="157" r="34"/><circle cx="1082" cy="157" r="26"/>
+  </g>
+  <circle cx="1082" cy="157" r="18" fill="url(#label)" stroke="#97e1f2" stroke-width="1.5"/>
+  <circle cx="1082" cy="157" r="10" fill="#217f99"/><circle cx="1082" cy="157" r="4" fill="#f5fcff"/>
+</g>
+</svg>
